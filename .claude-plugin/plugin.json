@@ -1,0 +1,32 @@
+{
+  "name": "testing",
+  "description": "Unified test suite analysis and orchestration — comprehensive test coverage review, gap detection, pyramid alignment, semantic validation, documentation consistency checking, and automated audit workflows with parallel subagents across any language or framework. Language and framework agnostic — works with any stack.",
+  "version": "0.3.0",
+  "author": {
+    "name": "glouie"
+  },
+  "repository": "https://cd.splunkdev.com/glouie/gskills",
+  "license": "Proprietary",
+  "keywords": [
+    "testing",
+    "coverage",
+    "unit-test",
+    "integration-test",
+    "functional-test",
+    "performance-test",
+    "test-pyramid",
+    "code-review",
+    "quality",
+    "orchestrator",
+    "audit",
+    "report",
+    "scorecard",
+    "subagent",
+    "agnostic",
+    "platform",
+    "compatibility",
+    "environment",
+    "cross-platform",
+    "portability"
+  ]
+}
